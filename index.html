@@ -416,6 +416,70 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
 .tile.add{align-items:center;justify-content:center;color:var(--blue);font-weight:600;background:transparent;box-shadow:inset 0 0 0 1.5px var(--sep)}
 .tile.add span{font-size:2rem;font-weight:300;line-height:1}
 .tiles-stats{margin-top:.75rem;color:var(--blue);font-size:.9375rem;min-height:44px;padding:0 .25rem}
+
+/* laps + remove */
+.stubw{position:relative;display:inline-flex;flex:none}
+.stubw .lap{position:absolute;top:-8px;right:-8px;background:#FFCC00;color:#1C1C1E;font-size:.8125rem;line-height:1;padding:3px 4px;border-radius:5px;box-shadow:0 0 0 1.5px var(--surface)}
+.ta-hero .stubw .lap{font-size:.875rem;top:-9px;right:-9px;padding:3px 5px}
+.led-star{color:#FFCC00;font-size:.875rem;line-height:1;margin-left:-.5rem;align-self:flex-start;margin-top:.125rem}
+.led-star:empty{display:none}
+.t-mark{margin:0 1rem .75rem;padding:.5rem .75rem;border-radius:10px;background:#FFCC00;color:#1C1C1E;font-weight:700;text-align:center}
+.t-mark[hidden]{display:none}
+.nb-star{color:#FFCC00;font-size:clamp(2.5rem,7vw,4.5rem);line-height:1;margin-top:-.75rem;letter-spacing:.1em}
+.rm{flex:none;min-height:36px;padding:0 .875rem;border-radius:999px;background:var(--red-soft);color:var(--red);font-size:.875rem;font-weight:600}
+
+.slip{color:var(--orange);font-weight:600}
+.sec-title .find{width:7.5rem;height:36px;border:0;border-radius:10px;background:var(--fill);padding:0 .75rem;font:inherit;font-size:.9375rem;font-weight:500;color:var(--label);letter-spacing:0}
+.sec-title .find::placeholder{color:var(--label-2)}
+.li .v b{font-weight:600;color:var(--label)}
+
+.closing{margin-top:1rem;padding:.75rem 1rem;border-radius:14px;background:var(--surface);box-shadow:var(--shadow);font-size:.9375rem;font-weight:500;color:var(--label-2)}
+.closing.low{color:var(--orange);font-weight:600}
+.closing.full{background:var(--red);color:#fff;font-weight:700;font-size:1.0625rem;box-shadow:none}
+.clearlink{color:var(--blue);font-size:.875rem;margin-left:.5rem;min-height:36px}
+.clearlink[hidden]{display:none}
+
+/* Self-serve */
+.pair{font-weight:500;color:var(--label-2);font-size:.9375rem}
+.kiosk{position:fixed;inset:0;z-index:45;background:var(--bg);display:flex;flex-direction:column;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);opacity:0;visibility:hidden;transition:opacity .25s ease-out,visibility 0s linear .25s}
+.kiosk.open{opacity:1;visibility:visible;transition:opacity .25s ease-out,visibility 0s}
+.k-top{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.5rem}
+.k-serving{display:flex;align-items:center;gap:.75rem;background:var(--led-bg);color:rgba(255,255,255,.6);border-radius:12px;padding:.5rem 1rem;font-size:.9375rem;font-weight:600}
+.k-serving b{font:700 2rem/1 ui-monospace,"SF Mono",Menlo,monospace;color:var(--led);text-shadow:0 0 10px rgba(255,59,48,.5)}
+.k-staff{min-height:44px;padding:0 1rem;border-radius:999px;color:var(--label-3);font-size:.875rem;position:relative;overflow:hidden}
+.k-staff::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--red)}
+.k-staff.holding::after{width:100%;transition:width 2s linear}
+.k-main{flex:1;display:flex;align-items:center;justify-content:center;padding:1rem 1.5rem 2rem;overflow-y:auto}
+.k-card{width:min(620px,100%);text-align:center;display:flex;flex-direction:column;align-items:center;gap:1rem}
+.k-card h2{font-size:clamp(1.75rem,4vw,2.5rem);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0}
+.k-lead{font-size:1.25rem;color:var(--label-2);margin:0;max-width:30ch}
+.k-foot{font-size:1.0625rem;color:var(--label-2);margin:.5rem 0 0}
+.k-kicker{font-size:1.125rem;font-weight:600;color:var(--red);margin:0}
+.k-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;width:100%;margin-top:1rem}
+.k-n{aspect-ratio:1;border-radius:24px;background:var(--surface);box-shadow:var(--shadow),inset 0 0 0 2px var(--sep);font-size:clamp(2.5rem,8vw,4rem);font-weight:700;color:var(--label)}
+.k-go{width:100%;min-height:76px;border-radius:20px;background:var(--red);color:#fff;font-size:1.375rem;font-weight:700;margin-top:.5rem}
+.k-go:disabled{opacity:.35}
+.k-back{min-height:48px;padding:0 1.25rem;color:var(--blue);font-size:1.0625rem}
+.k-tks{display:flex;gap:1rem;margin-bottom:.5rem}
+.k-tk{width:120px;height:84px;background:var(--red);border-radius:10px;display:grid;place-items:center;color:#fff;font-size:2.5rem;font-weight:800;
+  -webkit-mask:radial-gradient(circle 10px at 0 50%,transparent 9.5px,#000 10px) left/51% 100% no-repeat,radial-gradient(circle 10px at 100% 50%,transparent 9.5px,#000 10px) right/51% 100% no-repeat;
+  mask:radial-gradient(circle 10px at 0 50%,transparent 9.5px,#000 10px) left/51% 100% no-repeat,radial-gradient(circle 10px at 100% 50%,transparent 9.5px,#000 10px) right/51% 100% no-repeat}
+.k-tk:nth-child(2){transform:rotate(6deg)}
+.k-tk:first-child:not(:last-child){transform:rotate(-6deg)}
+.k-display{font-size:4.5rem;font-weight:800;color:var(--red);letter-spacing:.04em;line-height:1;min-height:4.5rem;font-variant-numeric:tabular-nums}
+.k-display.empty{color:var(--label-3)}
+.k-display small{font-size:2rem;color:var(--label-2);font-weight:700}
+.k-msg{color:var(--red);font-weight:600;font-size:1.0625rem;margin:0}
+.k-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;width:min(420px,100%)}
+.k-pad button{min-height:72px;border-radius:18px;background:var(--surface);box-shadow:var(--shadow),inset 0 0 0 1.5px var(--sep);font-size:2rem;font-weight:600}
+.k-pad .k-fn{font-size:1.125rem;color:var(--label-2)}
+.k-time{font-size:clamp(2.75rem,8vw,4.5rem);font-weight:800;letter-spacing:-.02em;line-height:1.05;color:var(--label);font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.k-staff.holding::after{transition:none}}
+
+.renum{display:grid;grid-template-columns:1fr auto auto;gap:.5rem;margin-top:1rem}
+.renum input{height:56px;border:0;border-radius:14px;background:var(--surface);box-shadow:var(--shadow);padding:0 1rem;font-size:1.75rem;font-weight:700;color:var(--red);font-variant-numeric:tabular-nums;min-width:0}
+.renum .btn{width:auto;padding:0 1.25rem}
+.fixno{color:var(--blue)}
 </style>
 </head>
 <body>
@@ -424,9 +488,10 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     <h1 class="title">Queue</h1>
     <button class="led" id="openBoard" aria-label="Open the next up screen">
       <span class="led-k">Now<br>serving</span>
-      <span class="led-v num" id="sServing" data-ghost="88"><span>–</span></span>
+      <span class="led-v num" id="sServing" data-ghost="88"><span>–</span></span><span class="led-star" id="sStar"></span>
       <svg class="led-x" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5 9 7M2.5 13.5 7 9"/></svg>
     </button>
+    <button class="help" id="openKiosk">Self-serve</button>
     <button class="help" id="openHelp">How it works</button>
     <button class="gear" id="openSettings" aria-label="Settings">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
@@ -445,6 +510,7 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
             <div class="t-no"><input id="nextNo" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="Set number" aria-label="Next ticket number"></div>
             <button class="circ" id="numUp" aria-label="Next ticket number">+</button>
           </div>
+          <div class="t-mark" id="tMark" hidden></div>
           <div class="perf" aria-hidden="true"></div>
           <div class="t-bot" id="tBot" aria-live="polite"></div>
         </div>
@@ -455,7 +521,7 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
       <div class="teamcard" style="margin-top:0">
         <div class="teamline"><span>Team free</span><b id="teamFree">–</b></div>
         <ul class="peers" id="peerList"></ul>
-        <div class="tc-foot"><button id="addPeerBtn">Add peer</button><button id="openStats">Session times</button></div>
+        <div class="tc-foot"><button id="addPeerBtn">Add peer</button><button id="editTeam">Remove</button><button id="openStats">Session times</button></div>
       </div>
     </section>
   </div>
@@ -468,7 +534,7 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
 
   <div id="mainCol">
     <section id="hereSec" aria-label="Waiting here">
-      <h2 class="sec-title">Waiting here <small id="cHere"></small></h2>
+      <h2 class="sec-title"><span>Waiting here <small id="cHere"></small></span><input class="find" id="findNo" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="Find ticket" aria-label="Find a ticket by number"></h2>
       <div class="group"><ul class="qlist" id="hereList"></ul></div>
     </section>
     <section id="awaySec" class="block" aria-label="Coming back">
@@ -481,6 +547,14 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
 <div class="nboard" id="nboard" role="dialog" aria-modal="true" aria-label="Next up screen" aria-hidden="true">
   <div class="nb-top"><span class="nb-k">Now serving</span><button class="nb-done" id="closeBoard">Back to desk</button></div>
   <div class="nb-main" id="nbMain"></div>
+</div>
+
+<div class="kiosk" id="kiosk" role="dialog" aria-modal="true" aria-label="Self-serve" aria-hidden="true">
+  <div class="k-top">
+    <div class="k-serving">Now serving <b id="kServing">–</b></div>
+    <button class="k-staff" id="kStaff" aria-label="Staff: hold to exit">Staff</button>
+  </div>
+  <div class="k-main" id="kMain"></div>
 </div>
 
 <div class="toast" id="toast" role="status"><span id="toastMsg"></span><button id="toastUndo">Undo</button></div>
@@ -513,6 +587,12 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
   </div>
 </div>
 
+<div class="sheet" id="ySheet" role="dialog" aria-modal="true" aria-labelledby="ysTitle" aria-hidden="true">
+  <div class="grab" aria-hidden="true"></div>
+  <div class="sh-head"><span style="width:44px"></span><h2 id="ysTitle">Shift summary</h2><button class="done" data-close>Done</button></div>
+  <div class="sh-body" id="ysBody"></div>
+</div>
+
 <div class="sheet" id="xSheet" role="dialog" aria-modal="true" aria-labelledby="xsTitle" aria-hidden="true">
   <div class="grab" aria-hidden="true"></div>
   <div class="sh-head"><span style="width:44px"></span><h2 id="xsTitle">Session times</h2><button class="done" data-close>Done</button></div>
@@ -530,6 +610,10 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
         <div class="mini" data-key="windowMin" data-step="5" data-min="5" data-max="60" data-unit="min"><button aria-label="Decrease">−</button><span class="div"></span><output></output><span class="div"></span><button aria-label="Increase">+</button></div></div>
       <div class="li"><div class="txt">Keep in reserve<span>Peers left out of wait estimates</span></div>
         <div class="mini" data-key="reserve" data-step="1" data-min="0" data-max="10" data-unit=""><button aria-label="Decrease">−</button><span class="div"></span><output></output><span class="div"></span><button aria-label="Increase">+</button></div></div>
+      <div class="li"><div class="txt">Service closes<span>Leave blank if there's no closing time</span></div>
+        <div style="display:flex;align-items:center"><input class="timein" id="closeAt" type="time"><button class="clearlink" id="closeClear">Clear</button></div></div>
+      <div class="li"><div class="txt">Last entry<span>Stop taking people this long before close</span></div>
+        <div class="mini" data-key="lastEntryMin" data-step="5" data-min="0" data-max="120" data-unit="min"><button aria-label="Decrease">−</button><span class="div"></span><output></output><span class="div"></span><button aria-label="Increase">+</button></div></div>
       <div class="li"><div class="txt">Highest ticket number<span>Numbering returns to 00 after this</span></div>
         <div class="mini" data-key="rollMax" data-step="1" data-min="9" data-max="9999" data-unit=""><button aria-label="Decrease">−</button><span class="div"></span><output></output><span class="div"></span><button aria-label="Increase">+</button></div></div>
     </div>
@@ -542,6 +626,7 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
         <button class="switch" id="wakeSwitch" role="switch" aria-checked="false" aria-label="Keep screen on"></button></div>
     </div>
     <div class="group">
+      <button class="li link" id="openSummary">Shift summary</button>
       <button class="li link" id="exportTickets">Export tickets</button>
       <button class="li link" id="exportStaff">Export team changes</button>
     </div>
@@ -557,11 +642,12 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
   <div class="sh-body">
     <div class="group"><ol class="steps">
       <li><div><b>Add the peers on shift</b><span>Tap Add peer and enter their initials. Tap a peer to mark them on break.</span></div></li>
-      <li><div><b>Give out a ticket</b><span>Tear off the next ticket and check the number matches the screen. Then tap <b style="display:inline">Straight in</b>, <b style="display:inline">Wait here</b> or <b style="display:inline">Come back</b>. For Come back, write the time on their ticket.</span></div></li>
+      <li><div><b>Give out a ticket</b><span>Tear off the next ticket and check the number matches the screen. Then tap <b style="display:inline">Straight in</b>, <b style="display:inline">Wait here</b> or <b style="display:inline">Come back</b>. For Come back, write the time on their ticket. If the screen says to draw a ★, draw it on the ticket.</span></div></li>
       <li><div><b>When someone comes back</b><span>Find their number under Coming back and tap Check in.</span></div></li>
       <li><div><b>When a peer is free</b><span>Call the top number under Waiting here, tap Start, then tap the peer's initials.</span></div></li>
       <li><div><b>When the session ends</b><span>When the peer says goodbye, tap Finished next to their initials.</span></div></li>
     </ol></div>
+    <p class="foot">Self-serve (top of the screen) lets people get their own time when no one is on the desk. To leave it, press and hold Staff for 2 seconds.</p>
     <p class="foot">Tap the red Now serving display for a full-screen view the team can use to start the next number.</p>
     <p class="foot">Made a mistake? Tap Undo at the bottom of the screen straight after.</p>
     <p class="foot">No service user names or details are recorded. Only ticket numbers, peer initials and times.</p>
@@ -576,8 +662,9 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
 <script>
 (function(){
   const KEY="queue-tracker-v1", MIN=60000;
-  const defaults={settings:{v:8,serviceMin:20,windowMin:15,reserve:1,rollMax:99,theme:"auto",wake:false,view:"list"},
+  const defaults={settings:{v:8,serviceMin:20,windowMin:15,reserve:1,rollMax:99,closeAt:"20:00",lastEntryMin:30,theme:"auto",wake:false,view:"list"},
     nextNo:null,peers:[],peerSeq:0,tickets:[],staffLog:[],eventLog:[],seq:0};
+  let editTeam=false;
   let S, storageOK=true, lastUndo=null, toastTimer=null, wakeLock=null, openSheet=null, sheetTicket=null, sheetPeer=null, lastIssued=null, pending=null;
 
   const $=id=>document.getElementById(id);
@@ -595,6 +682,8 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
       if(typeof S.seq!=="number") S.seq=S.tickets.length;
       if(typeof S.peerSeq!=="number") S.peerSeq=S.peers.length;
       S.tickets.forEach(t=>{ if(!t.route) t.route=t.winStart?"away":"onsite"; if(t.route==="onsite"&&!t.checkedIn) t.checkedIn=t.issued; if(!t.hist) t.hist=[]; });
+      // Older tickets: work out which time round the roll each was issued on.
+      let prev=null; S.tickets.slice().sort((a,b)=>a.issued-b.issued).forEach(t=>{ if(typeof t.lap!=="number") t.lap=lapAfter(prev,t.no); if(!t.deleted) prev=t; });
     }catch(e){ storageOK=false; S=clone(defaults); }
   }
   function save(){
@@ -618,6 +707,19 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
   const state=t=>t.noShow?"noshow":t.started?"done":(t.route==="away"&&!t.checkedIn)?"away":"here";
   const live=()=>S.tickets.filter(t=>!t.deleted);
   const byIssued=(a,b)=>a.issued-b.issued;
+  const qkey=t=>(t.lap||0)*(S.settings.rollMax+1)+t.no;
+  // A "lap" is one time round the 00-99 roll. Lap 0 = no mark, lap 1 = ★, lap 2 = ★★.
+  function lapAfter(prev,no){
+    if(!prev) return 0;
+    const half=(S.settings.rollMax+1)/2, pn=prev.no2!=null?prev.no2:prev.no, pl=prev.no2!=null?(prev.lap2||0):(prev.lap||0);
+    if(no<pn&&pn-no>half) return pl+1;
+    if(no>pn&&no-pn>half&&pl>0) return pl-1;
+    return pl;
+  }
+  const lastLive=()=>S.tickets.filter(t=>!t.deleted).sort(byIssued).pop()||null;
+  const nextLap=()=>S.nextNo==null?0:lapAfter(lastLive(),S.nextNo);
+  const STARS=n=>n<=0?"":n<=3?"★".repeat(n):"★"+n;
+  const L=t=>N(t.no)+STARS(t.lap||0)+(t.no2!=null?" & "+N(t.no2)+STARS(t.lap2||0):"");
   const wrap=n=>{ const m=S.settings.rollMax; return n>m?0:n<0?m:n; };
   const tracked=t=>"peerId" in t;                      // sessions started since peer tracking
   const isOpen=t=>t.started&&!t.finished&&!t.noShow&&!t.deleted&&tracked(t);
@@ -626,7 +728,7 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
   function usual(){
     const done=live().filter(t=>tracked(t)&&t.started&&t.finished&&!t.noShow).sort((a,b)=>a.finished-b.finished).slice(-10);
     if(done.length<3) return {min:S.settings.serviceMin,from:"setting",n:done.length};
-    return {min:Math.max(1,Math.round(done.reduce((s,t)=>s+(t.finished-t.started),0)/done.length/MIN)),from:"shift",n:done.length};
+    return {min:Math.max(1,Math.round(done.reduce((s,t)=>s+(t.finished-t.started)/(t.size||1),0)/done.length/MIN)),from:"shift",n:done.length};
   }
   const onShift=()=>S.peers.filter(p=>!p.onBreak);
   const cap=()=>Math.max(0,onShift().length-S.settings.reserve);
@@ -634,26 +736,28 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     const u=usual().min*MIN;
     const open=live().filter(isOpen).sort((a,b)=>a.started-b.started);
     const legacy=live().filter(t=>t.started&&!tracked(t)&&!t.finished&&!t.noShow&&t.started+S.settings.serviceMin*MIN>now);
-    return {open,ends:open.map(t=>Math.max(now,t.started+u)).concat(legacy.map(t=>t.started+S.settings.serviceMin*MIN))};
+    return {open,ends:open.map(t=>Math.max(now,t.started+u*(t.size||1))).concat(legacy.map(t=>t.started+S.settings.serviceMin*MIN))};
   }
-  function simulate(now,count,ends){
+  // items: a count, or a list of ticket sizes (2 tickets take twice as long).
+  function simulate(now,items,ends){
+    const sizes=Array.isArray(items)?items:Array(items).fill(1), count=sizes.length;
     const c=Math.max(1,cap()), u=usual().min*MIN;
     let s=ends.slice().sort((a,b)=>a-b);
     if(s.length>c) s=s.slice(0,c);
     while(s.length<c) s.unshift(now);
     const starts=[];
-    for(let i=0;i<count;i++){ s.sort((a,b)=>a-b); const x=s.shift(); starts.push(x); s.push(x+u); }
+    for(let i=0;i<count;i++){ s.sort((a,b)=>a-b); const x=s.shift(); starts.push(x); s.push(x+u*sizes[i]); }
     s.sort((a,b)=>a-b);
     return {starts,next:s[0]};
   }
   function model(now){
     const all=live();
-    const first=S.tickets.slice().sort(byIssued)[0], R=S.settings.rollMax+1, base=first?first.no:0;
-    const key=t=>((t.no-base)%R+R)%R;
+    const R=S.settings.rollMax+1;
+    const key=qkey;
     const here=all.filter(t=>state(t)==="here").sort((a,b)=>key(a)-key(b)||byIssued(a,b));
     const away=all.filter(t=>state(t)==="away").sort((a,b)=>(a.winStart||0)-(b.winStart||0)||byIssued(a,b));
     const {open,ends}=sessions(now);
-    const hs=simulate(now,here.length,ends), as=simulate(now,here.length+away.length,ends);
+    const sz=t=>t.size||1, hs=simulate(now,here.map(sz),ends), as=simulate(now,here.concat(away).map(sz),ends);
     const est={}; here.forEach((t,i)=>est[t.id]=hs.starts[i]);
     // Free = peers on shift with no open session. Reserve only affects wait estimates, so a spare peer can still take a walk-in.
     const freePeers=onShift().filter(p=>!open.some(x=>x.peerId===p.id)).length-open.filter(t=>t.peerId==null).length;
@@ -661,7 +765,7 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
   }
 
   /* ---------- Undo ---------- */
-  function snap(t){ t.hist.push({checkedIn:t.checkedIn,started:t.started,finished:t.finished||null,peer:t.peer,peerId:t.peerId,hadPeer:tracked(t),noShow:t.noShow,deleted:t.deleted||null}); }
+  function snap(t){ t.hist.push({no:t.no,lap:t.lap,no2:t.no2,lap2:t.lap2,quoteStart:t.quoteStart||null,checkedIn:t.checkedIn,started:t.started,finished:t.finished||null,peer:t.peer,peerId:t.peerId,hadPeer:tracked(t),noShow:t.noShow,deleted:t.deleted||null}); }
   function restore(t){
     const p=t.hist.pop(); if(!p) return;
     const had=p.hadPeer; delete p.hadPeer;
@@ -690,19 +794,20 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     const input=$("nextNo"), no=parseInt(input.value,10);
     if(isNaN(no)) { input.focus(); return; }
     const now=Date.now(), m=model(now), ids=[];
-    const t={id:++S.seq,no,route,issued:now,winStart:null,winEnd:null,checkedIn:null,started:null,finished:null,noShow:null,staffOnShift:onShift().length,capAtIssue:cap(),hist:[]};
+    const lap=lapAfter(lastLive(),no);
+    const t={id:++S.seq,no,lap,route,issued:now,winStart:null,winEnd:null,checkedIn:null,started:null,finished:null,noShow:null,staffOnShift:onShift().length,capAtIssue:cap(),hist:[]};
     let info=null;
     if(route==="direct"){
       if(peerId!=null){ const f=finishPeer(peerId,now); if(f) ids.push(f); }
       t.checkedIn=now; t.started=now; t.peerId=peerId; t.peer=peerId!=null?(peerById(peerId)||{}).ini||null:null;
     }
-    if(route==="onsite"){ t.checkedIn=now; info=Math.max(0,mins(m.hereNext-now)); }
+    if(route==="onsite"){ t.checkedIn=now; info=Math.max(0,mins(m.hereNext-now)); t.quoteStart=Math.max(now,m.hereNext); }
     if(route==="away"){ const five=5*MIN; t.winStart=Math.max(now,Math.round(m.awayNext/five)*five); t.winEnd=t.winStart+S.settings.windowMin*MIN; }
-    const dup=live().some(x=>x.no===no&&["here","away"].includes(state(x)));
+    const dup=live().some(x=>x.no===no&&(x.lap||0)===lap&&["here","away"].includes(state(x)));
     S.tickets.push(t); S.nextNo=wrap(no+1); save();
     lastIssued={id:t.id,dup,info};
     lastUndo={ids,issued:{id:t.id,prevNext:no}};
-    toast("Ticket "+N(no)+(route==="direct"?(t.peer?" with "+t.peer:" went straight in"):route==="onsite"?" is waiting here":" will come back"));
+    toast("Ticket "+L(t)+(route==="direct"?(t.peer?" with "+t.peer:" went straight in"):route==="onsite"?" is waiting here":" will come back"));
     render(true);
   }
 
@@ -714,7 +819,7 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     t.started=now; if(!t.checkedIn) t.checkedIn=now;
     t.peerId=peerId; t.peer=peerId!=null?(peerById(peerId)||{}).ini||null:null;
     save(); lastUndo={ids};
-    toast("Ticket "+N(t.no)+(t.peer?" with "+t.peer:" started"));
+    toast("Ticket "+L(t)+(t.peer?" with "+t.peer:" started"));
     closeSheets(); render();
   }
 
@@ -724,12 +829,12 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     const t=S.tickets.find(x=>x.id===id); if(!t) return;
     const now=Date.now();
     snap(t);
-    if(what==="checkin") t.checkedIn=now;
+    if(what==="checkin"){ t.checkedIn=now; const e=model(now).est[t.id]; if(e!=null) t.quoteStart=Math.max(now,e); }
     if(what==="finish") t.finished=now;
     if(what==="noshow") t.noShow=now;
     if(what==="remove") t.deleted=now;
     save(); lastUndo={ids:[id]};
-    toast("Ticket "+N(t.no)+" "+verbs[what]+(what==="finish"&&t.peer?", "+t.peer+" is free":""));
+    toast("Ticket "+L(t)+" "+verbs[what]+(what==="finish"&&t.peer?", "+t.peer+" is free":""));
     if(openSheet==="tSheet"||openSheet==="mSheet") closeSheets();
     render();
   }
@@ -753,7 +858,7 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     const btn=(p,sub,cls)=>'<button class="'+cls+'" data-pick="'+p.id+'"><b>'+esc(p.ini)+'</b><span>'+sub+'</span></button>';
     let h='';
     if(free.length) h+='<div class="pick-k">Free</div><div class="pick">'+free.map(p=>btn(p,"Free","isfree")).join("")+'</div>';
-    if(busy.length) h+='<div class="pick-k">Busy. Choosing one finishes their current session.</div><div class="pick">'+busy.map(p=>{ const s=open.find(x=>x.peerId===p.id); return btn(p,"With "+N(s.no)+", "+durFmt(mins(now-s.started)),""); }).join("")+'</div>';
+    if(busy.length) h+='<div class="pick-k">Busy. Choosing one finishes their current session.</div><div class="pick">'+busy.map(p=>{ const s=open.find(x=>x.peerId===p.id); return btn(p,"With "+L(s)+", "+durFmt(mins(now-s.started)),""); }).join("")+'</div>';
     if(!avail.length) h+='<p class="foot" style="margin-top:.25rem">No peers on shift yet. Add peers from the team card.</p>';
     h+='<div class="ta-acts" style="margin-top:1.25rem"><button class="btn btn-tint" data-pick="skip">Skip, no peer</button></div>';
     $("psBody").innerHTML=h;
@@ -773,10 +878,10 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
   function peerAction(pid,what){
     const p=peerById(pid); if(!p) return;
     const now=Date.now();
-    if(what==="finish"){ const id=finishPeer(pid,now); if(id){ save(); lastUndo={ids:[id]}; const t=S.tickets.find(x=>x.id===id); toast("Ticket "+N(t.no)+" finished, "+p.ini+" is free"); } }
+    if(what==="finish"){ const id=finishPeer(pid,now); if(id){ save(); lastUndo={ids:[id]}; const t=S.tickets.find(x=>x.id===id); toast("Ticket "+L(t)+" finished, "+p.ini+" is free"); } }
     if(what==="break"||what==="back"){ lastUndo={peer:{id:pid,prev:{onBreak:p.onBreak}}}; p.onBreak=what==="break"; S.eventLog.push({t:now,type:what==="break"?"break_start":"break_end",value:p.ini}); save(); toast(p.ini+(p.onBreak?" on break":" back from break")); }
-    if(what==="remove"){ const i=S.peers.indexOf(p); S.peers.splice(i,1); S.eventLog.push({t:now,type:"peer_removed",value:p.ini}); lastUndo={peer:{id:pid,removed:p,index:i}}; save(); toast(p.ini+" removed from shift"); }
-    closeSheets(); render();
+    if(what==="remove"){ const fid=finishPeer(pid,now); const i=S.peers.indexOf(p); S.peers.splice(i,1); S.eventLog.push({t:now,type:"peer_removed",value:p.ini}); lastUndo={ids:fid?[fid]:[],peer:{id:pid,removed:p,index:i}}; if(!S.peers.length) editTeam=false; save(); toast(p.ini+" removed"+(fid?", session finished":"")); }
+    if(openSheet) closeSheets(); render();
   }
   function renderPeerSheet(){
     const p=peerById(sheetPeer); if(!p){ closeSheets(); return; }
@@ -784,12 +889,12 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     $("msTitle").textContent=p.ini;
     const st=sessionStats().find(r=>r.id===p.id)||{n:0,avg:null};
     let h='<div class="group">'+
-      '<div class="li"><span>Now</span><span class="v">'+(s?'With '+N(s.no)+' for '+durFmt(mins(now-s.started)):p.onBreak?'On break':'Free')+'</span></div>'+
+      '<div class="li"><span>Now</span><span class="v">'+(s?'With '+L(s)+' for '+durFmt(mins(now-s.started)):p.onBreak?'On break':'Free')+'</span></div>'+
       '<div class="li"><span>Sessions this shift</span><span class="v">'+st.n+'</span></div>'+
       '<div class="li"><span>Average session</span><span class="v">'+durFmt(st.avg)+'</span></div></div><div class="ta-acts">';
-    if(s) h+='<button class="btn btn-green" data-peer="'+p.id+'" data-pact="finish">Finished with '+N(s.no)+'</button>';
+    if(s) h+='<button class="btn btn-green" data-peer="'+p.id+'" data-pact="finish">Finished with '+L(s)+'</button>';
     else h+=p.onBreak?'<button class="btn btn-green" data-peer="'+p.id+'" data-pact="back">Back from break</button>':'<button class="btn btn-tint" data-peer="'+p.id+'" data-pact="break">On break</button>';
-    if(!s) h+='<button class="btn btn-plain" data-peer="'+p.id+'" data-pact="remove">Remove from shift</button>';
+    h+='<button class="btn btn-plain" data-peer="'+p.id+'" data-pact="remove">Remove from shift</button>';
     $("msBody").innerHTML=h+'</div>';
   }
   function sessionStats(){
@@ -810,7 +915,28 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
 
   /* ---------- Render ---------- */
   const CHEV='<svg class="chev" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg>';
-  const stub=t=>'<span class="stub">'+N(t.no)+'</span>';
+  // What they were told vs what the queue says now.
+  function waitLine(t,est,now){
+    if(est==null) return '';
+    const nowTxt='now about '+tFmt(Math.max(now,est));
+    if(!t.quoteStart) return nowTxt.charAt(0).toUpperCase()+nowTxt.slice(1);
+    const late=mins(est-t.quoteStart);
+    return 'Told '+tFmt(t.quoteStart)+', <span class="'+(late>=5?'slip':'')+'">'+nowTxt+'</span>';
+  }
+  // Last entry = closing time minus the last-entry buffer. Handles shifts that run past midnight.
+  function lastEntryAt(now){
+    const c=S.settings.closeAt; if(!c) return null;
+    const [h,m]=c.split(":").map(Number), d=new Date(now); d.setHours(h,m,0,0);
+    let close=d.getTime(); if(close<now-12*3600000) close+=86400000; else if(close>now+12*3600000) close-=86400000;
+    return close-S.settings.lastEntryMin*MIN;
+  }
+  // How many more people could start before last entry, after everyone already waiting or coming back.
+  function spotsLeft(now,M,last){
+    const q=M.here.length+M.away.length, sim=simulate(now,M.here.concat(M.away).map(t=>t.size||1).concat(Array(300).fill(1)),sessions(now).ends);
+    let n=0; for(let i=q;i<sim.starts.length;i++){ if(sim.starts[i]<=last) n++; else break; }
+    return n;
+  }
+  const stub=t=>t.lap?'<span class="stubw"><span class="stub">'+N(t.no)+'</span><sup class="lap">'+STARS(t.lap)+'</sup></span>':'<span class="stub">'+N(t.no)+'</span>';
 
   function render(fresh){
     const now=Date.now(), M=model(now), {all,open,here,away,est,hereNext,awayNext,free}=M, u=usual().min;
@@ -818,17 +944,20 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     const last=all.filter(t=>t.started&&!t.noShow).sort((a,b)=>b.started-a.started)[0];
     const led=$("sServing");
     led.firstElementChild.textContent=last?N(last.no):"–";
+    $("sStar").textContent=last?STARS(last.lap||0):"";
     led.dataset.ghost="8".repeat(digits());
 
     // Ticket card
     const nn=$("nextNo"); if(document.activeElement!==nn) nn.value=N(S.nextNo);
+    const nl=nextLap(), mk=$("tMark");
+    mk.hidden=!(S.nextNo!=null&&nl>0); mk.textContent="Draw "+STARS(nl)+" on this ticket";
     const li=lastIssued&&S.tickets.find(t=>t.id===lastIssued.id&&!t.deleted);
     const bot=$("tBot");
     if(li){
       let inner;
-      if(li.route==="direct") inner='<div class="a">Ticket '+N(li.no)+'</div><div class="w">'+(li.peer?'With '+esc(li.peer):'Went straight in')+'</div>';
-      else if(li.route==="onsite") inner='<div class="a">Ticket '+N(li.no)+'</div><div class="w">Waiting here</div><div class="b">'+(lastIssued.info!=null?'About '+durFmt(lastIssued.info):'')+'</div>';
-      else inner='<div class="a">Ticket '+N(li.no)+' comes back</div><div class="w">'+tShort(li.winStart)+' – '+tFmt(li.winEnd)+'</div><div class="b">Write this on the ticket</div>';
+      if(li.route==="direct") inner='<div class="a">Ticket '+L(li)+'</div><div class="w">'+(li.peer?'With '+esc(li.peer):'Went straight in')+'</div>';
+      else if(li.route==="onsite") inner='<div class="a">Ticket '+L(li)+'</div><div class="w">Waiting here</div><div class="b">'+(lastIssued.info!=null?'About '+durFmt(lastIssued.info):'')+'</div>';
+      else inner='<div class="a">Ticket '+L(li)+' comes back</div><div class="w">'+tShort(li.winStart)+' – '+tFmt(li.winEnd)+'</div><div class="b">Write this on the ticket</div>';
       if(lastIssued.dup) inner+='<div class="b warnline">This number is already in the queue.</div>';
       bot.innerHTML='<div class="t-res'+(fresh?'':' in')+'">'+inner+'</div>';
       if(fresh) requestAnimationFrame(()=>requestAnimationFrame(()=>bot.firstElementChild.classList.add("in")));
@@ -839,10 +968,17 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     const hereWait=Math.max(0,mins(hereNext-now));
     const five=5*MIN, ws=Math.max(now,Math.round(awayNext/five)*five), win=tShort(ws)+" – "+tFmt(ws+S.settings.windowMin*MIN);
     const flag=txt=>'<span class="flagtxt">'+txt+'</span>';
-    $("routes").innerHTML='<div class="routes">'+
-      '<button class="route r-in" data-route="direct"'+(noNum?' disabled':'')+'><span class="dot"></span><span class="rt"><b>Straight in</b><span>'+(free>0?'':flag('No team free'))+'</span></span></button>'+
-      '<button class="route r-here" data-route="onsite"'+(noNum?' disabled':'')+'><span class="dot"></span><span class="rt"><b>Wait here</b><span></span></span><span class="rv">About '+durFmt(hereWait)+'</span></button>'+
-      '<button class="route r-away" data-route="away"'+(noNum?' disabled':'')+'><span class="dot"></span><span class="rt"><b>Come back</b><span></span></span><span class="rv">'+win+'</span></button>'+
+    const lastIn=lastEntryAt(now), past=lastIn!=null&&now>lastIn;
+    const hereLate=lastIn!=null&&Math.max(now,hereNext)>lastIn, awayLate=lastIn!=null&&ws>lastIn;
+    let strip='';
+    if(lastIn!=null){
+      const n=past?0:spotsLeft(now,M,lastIn);
+      strip='<div class="closing'+(n===0?' full':n<=3?' low':'')+'">'+(past?'Last entry was '+tFmt(lastIn)+'. We\'re full.':n===0?'Full. Last entry '+tFmt(lastIn)+'.':'Last entry '+tFmt(lastIn)+', '+n+' more '+(n===1?'person':'people')+' can fit')+'</div>';
+    }
+    $("routes").innerHTML=strip+'<div class="routes">'+
+      '<button class="route r-in" data-route="direct"'+(noNum?' disabled':'')+'><span class="dot"></span><span class="rt"><b>Straight in</b><span>'+(past?flag('After last entry'):free>0?'':flag('No team free'))+'</span></span></button>'+
+      '<button class="route r-here" data-route="onsite"'+(noNum?' disabled':'')+'><span class="dot"></span><span class="rt"><b>Wait here</b><span>'+(hereLate?flag('After last entry'):'')+'</span></span><span class="rv">About '+durFmt(hereWait)+'</span></button>'+
+      '<button class="route r-away" data-route="away"'+(noNum?' disabled':'')+'><span class="dot"></span><span class="rt"><b>Come back</b><span>'+(awayLate?flag('After last entry'):'')+'</span></span><span class="rv">'+win+'</span></button>'+
     '</div>';
 
     // Team
@@ -851,25 +987,27 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     const peerRows=S.peers.map(p=>{
       const s=open.find(x=>x.peerId===p.id);
       const cls=s?"busy":p.onBreak?"brk":"free";
-      const txt=s?'<span class="muted">with</span><span class="tk">'+N(s.no)+'</span><span class="m'+(over(s)?' over':'')+'">'+durFmt(mins(now-s.started))+'</span>':p.onBreak?'<span class="muted">On break</span>':'<span class="free">Free</span>';
+      const txt=s?'<span class="muted">with</span><span class="tk">'+L(s)+'</span><span class="m'+(over(s)?' over':'')+'">'+durFmt(mins(now-s.started))+'</span>':p.onBreak?'<span class="muted">On break</span>':'<span class="free">Free</span>';
+      if(editTeam) return '<li class="peer '+cls+'"><span class="ini">'+esc(p.ini)+'</span><span class="pt">'+txt+'</span><button class="rm" data-peer="'+p.id+'" data-pact="remove">Remove</button></li>';
       return '<li class="peer '+cls+'" data-peer-open="'+p.id+'"><span class="ini">'+esc(p.ini)+'</span><span class="pt">'+txt+'</span>'+(s?'<button class="fin" data-id="'+s.id+'" data-act="finish">Finished</button>':'')+'</li>';
     });
-    open.filter(t=>t.peerId==null).forEach(s=>peerRows.push('<li class="peer none"><span class="ini">–</span><span class="pt"><span class="muted">No peer,</span><span class="tk">'+N(s.no)+'</span><span class="m'+(over(s)?' over':'')+'">'+durFmt(mins(now-s.started))+'</span></span><button class="fin" data-id="'+s.id+'" data-act="finish">Finished</button></li>'));
+    open.filter(t=>t.peerId==null).forEach(s=>peerRows.push('<li class="peer none"><span class="ini">–</span><span class="pt"><span class="muted">No peer,</span><span class="tk">'+L(s)+'</span><span class="m'+(over(s)?' over':'')+'">'+durFmt(mins(now-s.started))+'</span></span><button class="fin" data-id="'+s.id+'" data-act="finish">Finished</button></li>'));
+    $("editTeam").textContent=editTeam?"Done":"Remove";
     $("peerList").innerHTML=peerRows.length?peerRows.join(""):'<li class="tc-empty">Add the peers on shift to start.</li>';
     if(S.settings.view==="peers") renderTiles(now,open,here,free,over);
 
     // Waiting here
     $("cHere").textContent=here.length?here.length:"";
-    $("hereList").innerHTML=here.length? here.map((t,i)=>'<li class="li q" data-open="'+t.id+'" tabindex="0" aria-label="Ticket '+N(t.no)+'">'+stub(t)+
-        '<div class="q-main"><div class="q-t">Waiting '+durFmt(mins(now-(t.checkedIn||t.issued)))+'</div><div class="q-s">'+(i===0?'<span class="due">Next</span>':'')+'</div></div>'+
+    $("hereList").innerHTML=here.length? here.map((t,i)=>'<li class="li q" data-open="'+t.id+'" tabindex="0" aria-label="Ticket '+L(t)+'">'+stub(t)+
+        '<div class="q-main"><div class="q-t">Waiting '+durFmt(mins(now-(t.checkedIn||t.issued)))+(t.no2!=null?' <span class="pair">+ '+N(t.no2)+STARS(t.lap2||0)+'</span>':'')+'</div><div class="q-s">'+(i===0?'<span class="due">Next</span>'+(t.quoteStart?', '+waitLine(t,est[t.id],now).replace(/^T/,'t'):''):waitLine(t,est[t.id],now))+'</div></div>'+
         '<button class="chip chip-take" data-id="'+t.id+'" data-act="start">Start</button>'+CHEV+'</li>').join("") : '<li class="empty">No one is waiting.</li>';
 
     // Coming back
     $("cAway").textContent=away.length?away.length:"";
     $("awayList").innerHTML=away.length? away.map(t=>{
       const sub=now<t.winStart?'Due in '+durFmt(mins(t.winStart-now)):now<=t.winEnd?'<span class="due">Due now</span>':'<span class="past">Late</span>';
-      return '<li class="li q away" data-open="'+t.id+'" tabindex="0" aria-label="Ticket '+N(t.no)+', '+winFmt(t)+'">'+stub(t)+
-        '<div class="q-main"><div class="q-t">'+winFmt(t)+'</div><div class="q-s">'+sub+'</div></div>'+
+      return '<li class="li q away" data-open="'+t.id+'" tabindex="0" aria-label="Ticket '+L(t)+', '+winFmt(t)+'">'+stub(t)+
+        '<div class="q-main"><div class="q-t">'+winFmt(t)+(t.no2!=null?' <span class="pair">+ '+N(t.no2)+STARS(t.lap2||0)+'</span>':'')+'</div><div class="q-s">'+sub+'</div></div>'+
         '<button class="chip chip-check" data-id="'+t.id+'" data-act="checkin">Check in</button>'+CHEV+'</li>';
     }).join("") : '<li class="empty">No one is coming back.</li>';
 
@@ -877,22 +1015,39 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     if(openSheet==="mSheet"&&sheetPeer) renderPeerSheet();
     if(openSheet==="pSheet") renderPicker();
     if(openSheet==="xSheet") renderStats();
+    if(openSheet==="ySheet") renderSummary();
     if(boardOpen) renderBoard(now,here,away,free,all);
+    if(kioskOpen&&kStep==="start") renderKiosk();
   }
 
   function renderTicketSheet(){
     const t=S.tickets.find(x=>x.id===sheetTicket); if(!t) return;
     const now=Date.now(), st=state(t);
     if(!["here","away"].includes(st)||t.deleted){ closeSheets(); return; }
-    $("tsTitle").textContent="Ticket "+N(t.no);
-    const rows=[['Issued',tFmt(t.issued)]];
-    if(t.winStart) rows.push(['Return window',winFmt(t)]);
-    if(st==="here") rows.push(['Waiting here',durFmt(mins(now-(t.checkedIn||t.issued)))]);
+    $("tsTitle").textContent="Ticket "+L(t);
+    const M=model(now), rows=[['Issued',tFmt(t.issued)]];
+    if(t.winStart) rows.push(['Told to come back',winFmt(t)]);
+    if(st==="here"){
+      if(t.quoteStart) rows.push(['Told they\'d be seen',tFmt(t.quoteStart)]);
+      rows.push(['Waiting so far',durFmt(mins(now-(t.checkedIn||t.issued)))]);
+      const e=M.est[t.id];
+      if(e!=null){ const left=Math.max(0,mins(e-now)), late=t.quoteStart?mins(e-t.quoteStart):0;
+        rows.push(['Likely seen now','<b class="'+(late>=5?'slip':'')+'">'+(left<=0?'Next free peer':'About '+tFmt(e)+' ('+durFmt(left)+')')+'</b>']); }
+    } else {
+      // If they checked in right now, where would they land?
+      const list=M.here.concat([t]).sort((a,b)=>qkey(a)-qkey(b)||byIssued(a,b));
+      const sim=simulate(now,list.map(x=>x.size||1),sessions(now).ends), e=sim.starts[list.indexOf(t)];
+      const left=Math.max(0,mins(e-now));
+      rows.push(['If they check in now','<b>'+(left<=0?'Next free peer':'About '+tFmt(e)+' ('+durFmt(left)+')')+'</b>']);
+    }
     const main=st==="away"?'<button class="btn btn-green" data-id="'+t.id+'" data-act="checkin">Check in</button><div class="row2"><button class="btn btn-tint" data-id="'+t.id+'" data-act="start">Start now</button><button class="btn btn-tint" data-id="'+t.id+'" data-act="noshow">No-show</button></div>'
-                         :'<button class="btn btn-green" data-id="'+t.id+'" data-act="start">Start '+N(t.no)+'</button><button class="btn btn-tint" data-id="'+t.id+'" data-act="noshow">No-show</button>';
+                         :'<button class="btn btn-green" data-id="'+t.id+'" data-act="start">Start '+L(t)+'</button><button class="btn btn-tint" data-id="'+t.id+'" data-act="noshow">No-show</button>';
     $("tsBody").innerHTML='<div class="ta-hero">'+stub(t)+'<div><div class="w">'+(st==="away"?'Coming back':'Waiting here')+'</div><div class="s">'+(st==="away"?winFmt(t):'Waiting '+durFmt(mins(now-(t.checkedIn||t.issued))))+'</div></div></div>'+
       '<div class="group">'+rows.map(r=>'<div class="li"><span>'+r[0]+'</span><span class="v">'+r[1]+'</span></div>').join("")+'</div>'+
-      '<div class="ta-acts">'+main+'<button class="btn btn-plain" data-id="'+t.id+'" data-act="remove">Remove ticket</button></div>';
+      (editNo===t.id
+        ? '<div class="renum"><input id="renumIn" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" value="'+esc(editVal)+'" aria-label="Correct ticket number"><button class="btn btn-green" id="renumSave">Save</button><button class="btn btn-tint" id="renumCancel">Cancel</button></div>'+(editMsg?'<p class="foot warnline">'+editMsg+'</p>':'')
+        : '')+
+      '<div class="ta-acts">'+main+(editNo===t.id?'':'<button class="btn btn-plain fixno" data-renum="'+t.id+'">Fix ticket number</button>')+'<button class="btn btn-plain" data-id="'+t.id+'" data-act="remove">Remove ticket</button></div>';
   }
 
 
@@ -908,13 +1063,146 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
       if(p.onBreak) return '<div class="tile brk"><button class="tile-h" data-peer-open="'+p.id+'"><span class="t-ini">'+esc(p.ini)+'</span><span class="t-st">On break</span></button><div class="t-now"></div>'+
         '<button class="tile-btn tb-back" data-peer="'+p.id+'" data-pact="back">Back from break</button></div>';
       return '<div class="tile free"><button class="tile-h" data-peer-open="'+p.id+'"><span class="t-ini">'+esc(p.ini)+'</span><span class="t-st">Free</span></button><div class="t-now"></div>'+
-        (nx?'<button class="tile-btn tb-go" data-assign="'+p.id+'">Start '+N(nx.no)+'</button>':'<button class="tile-btn" disabled>No one waiting</button>')+'</div>';
+        (nx?'<button class="tile-btn tb-go" data-assign="'+p.id+'">Start '+L(nx)+'</button>':'<button class="tile-btn" disabled>No one waiting</button>')+'</div>';
     });
     open.filter(t=>t.peerId==null).forEach(s=>tiles.push('<div class="tile busy none"><div class="tile-h"><span class="t-ini">–</span><span class="t-st">No peer</span></div>'+
       '<div class="t-now">'+stub(s)+'<span class="t-m'+(over(s)?' over':'')+'">'+durFmt(mins(now-s.started))+'</span></div><button class="tile-btn tb-fin" data-id="'+s.id+'" data-act="finish">Finished</button></div>'));
     tiles.push('<button class="tile add" id="tileAdd"><span>+</span>Add peer</button>');
     $("tiles").innerHTML=tiles.join("");
   }
+
+  /* ---------- Self-serve mode ---------- */
+  // Service users pick how many samples, take 1 or 2 tickets, type the number and get a time.
+  let kioskOpen=false, kStep="start", kSize=1, kSamples=1, kInput="", kMsg="", kResult=null, kTimer=null;
+  const KIOSK_IDLE=60000, KIOSK_DONE=40000;
+  function kFull(now){
+    const lastIn=lastEntryAt(now); if(lastIn==null) return null;
+    if(now>lastIn) return lastIn;
+    return spotsLeft(now,model(now),lastIn)===0?lastIn:null;
+  }
+  function kGo(step){ kStep=step; kMsg=""; renderKiosk(); kArm(); }
+  function kArm(){ clearTimeout(kTimer); if(!kioskOpen||kStep==="start") return; kTimer=setTimeout(()=>{ kInput=""; kGo("start"); }, kStep==="result"?KIOSK_DONE:KIOSK_IDLE); }
+  function kTicketsArt(n){
+    const one='<span class="k-tk"><span>?</span></span>';
+    return '<div class="k-tks">'+one+(n>1?one:'')+'</div>';
+  }
+  function renderKiosk(){
+    const now=Date.now(), el=$("kMain");
+    const last=live().filter(t=>t.started&&!t.noShow).sort((a,b)=>b.started-a.started)[0];
+    $("kServing").textContent=last?L(last):"–";
+    const full=kFull(now);
+    if(kStep==="start"){
+      if(full!=null){ el.innerHTML='<div class="k-card"><h2>We\'re full for today</h2><p class="k-lead">We can\'t take any more samples. Please talk to a peer.</p></div>'; return; }
+      el.innerHTML='<div class="k-card"><h2>How many samples do you want to test?</h2>'+
+        '<div class="k-grid">'+[1,2,3,4].map(n=>'<button class="k-n" data-ks="'+n+'">'+n+'</button>').join("")+'</div>'+
+        '<p class="k-foot">More than 4? Please talk to a peer.</p></div>';
+      return;
+    }
+    if(kStep==="tickets"){
+      el.innerHTML='<div class="k-card">'+kTicketsArt(kSize)+'<h2>Take '+(kSize===1?'1 ticket':'2 tickets')+'</h2>'+
+        '<p class="k-lead">From the red ticket machine.</p>'+
+        '<button class="k-go" data-kgo="number">I\'ve got '+(kSize===1?'my ticket':'my tickets')+'</button>'+
+        '<button class="k-back" data-kgo="start">Back</button></div>';
+      return;
+    }
+    if(kStep==="number"){
+      const keys=[1,2,3,4,5,6,7,8,9,"clr",0,"del"];
+      el.innerHTML='<div class="k-card"><h2>'+(kSize===1?'Type the number on your ticket':'Type the number on your first ticket')+'</h2>'+
+        '<div class="k-display'+(kInput?'':' empty')+'">'+(kInput||'–'.repeat(digits()))+(kSize>1&&kInput?'<small> & '+N(wrap(parseInt(kInput,10)+1))+'</small>':'')+'</div>'+
+        (kMsg?'<p class="k-msg">'+kMsg+'</p>':'')+
+        '<div class="k-pad">'+keys.map(k=>'<button data-kk="'+k+'"'+(k==="clr"||k==="del"?' class="k-fn"':'')+'>'+(k==="clr"?'Clear':k==="del"?'⌫':k)+'</button>').join("")+'</div>'+
+        '<button class="k-go" data-kgo="submit"'+(kInput?'':' disabled')+'>Get my time</button>'+
+        '<button class="k-back" data-kgo="tickets">Back</button></div>';
+      return;
+    }
+    if(kStep==="result"&&kResult){
+      const r=kResult, label='Ticket'+(r.t.no2!=null?'s ':' ')+L(r.t);
+      if(r.kind==="full") el.innerHTML='<div class="k-card"><h2>Sorry, we\'re full</h2><p class="k-lead">We can\'t fit you in before we close. Please hand your ticket'+(kSize>1?'s':'')+' to a peer.</p><button class="k-go" data-kgo="start">Done</button></div>';
+      else if(r.kind==="here") el.innerHTML='<div class="k-card"><p class="k-kicker">'+label+'</p><h2>Please wait nearby</h2>'+
+        '<div class="k-time">About '+durFmt(r.wait)+'</div><p class="k-lead">We\'ll call your number. Keep your ticket'+(kSize>1?'s':'')+'.</p><button class="k-go" data-kgo="start">Done</button></div>';
+      else el.innerHTML='<div class="k-card"><p class="k-kicker">'+label+'</p><h2>Come back between</h2>'+
+        '<div class="k-time">'+tShort(r.t.winStart)+' – '+tFmt(r.t.winEnd)+'</div><p class="k-lead">Bring your ticket'+(kSize>1?'s':'')+' back with you. You can take a photo of this screen.</p><button class="k-go" data-kgo="start">Done</button></div>';
+    }
+  }
+  function kSubmit(){
+    const no=parseInt(kInput,10), now=Date.now();
+    if(isNaN(no)||no>S.settings.rollMax){ kMsg="That isn't a ticket number. Check your ticket."; renderKiosk(); return; }
+    const lap=lapAfter(lastLive(),no), no2=kSize>1?wrap(no+1):null, lap2=no2==null?null:(no2<no?lap+1:lap);
+    const clash=n=>live().some(x=>["here","away"].includes(state(x))&&((x.no===n&&(x.lap||0)===lap)||(x.no2===n&&(x.lap2||0)===lap)));
+    if(clash(no)||(no2!=null&&clash(no2))){ kMsg="That number is already in the queue. Check your ticket or talk to a peer."; renderKiosk(); return; }
+    const M=model(now), lastIn=lastEntryAt(now);
+    const hereStart=Math.max(now,M.hereNext), stayHere=hereStart-now<=usual().min*MIN;
+    const start=stayHere?hereStart:M.awayNext;
+    if(lastIn!=null&&start>lastIn){ kResult={kind:"full"}; kInput=""; kGo("result"); return; }
+    const t={id:++S.seq,no,lap,size:kSize,samples:kSamples,source:"self-serve",route:stayHere?"onsite":"away",issued:now,winStart:null,winEnd:null,checkedIn:null,started:null,finished:null,noShow:null,staffOnShift:onShift().length,capAtIssue:cap(),hist:[]};
+    if(no2!=null){ t.no2=no2; t.lap2=lap2; }
+    if(stayHere){ t.checkedIn=now; t.quoteStart=hereStart; }
+    else { const five=5*MIN; t.winStart=Math.max(now,Math.round(M.awayNext/five)*five); t.winEnd=t.winStart+S.settings.windowMin*MIN; }
+    S.tickets.push(t); S.nextNo=wrap((no2!=null?no2:no)+1); save();
+    kResult={kind:stayHere?"here":"away",t,wait:Math.max(0,mins(hereStart-now))};
+    kInput=""; kGo("result"); render();
+  }
+  function openKiosk(){ kioskOpen=true; kInput=""; $("kiosk").classList.add("open"); $("kiosk").setAttribute("aria-hidden","false"); closeSheets(true); kGo("start"); }
+  function closeKiosk(){ kioskOpen=false; clearTimeout(kTimer); $("kiosk").classList.remove("open"); $("kiosk").setAttribute("aria-hidden","true"); render(); }
+  // Staff exit: press and hold for 2 seconds so service users don't leave by accident.
+  (function(){
+    let h=null; const b=$("kStaff");
+    const start=e=>{ e.preventDefault(); b.classList.add("holding"); h=setTimeout(()=>{ b.classList.remove("holding"); closeKiosk(); },2000); };
+    const stop=()=>{ clearTimeout(h); b.classList.remove("holding"); };
+    b.addEventListener("pointerdown",start); ["pointerup","pointerleave","pointercancel"].forEach(ev=>b.addEventListener(ev,stop));
+    b.addEventListener("keydown",e=>{ if(e.key==="Enter"&&e.repeat===false) start(e); }); b.addEventListener("keyup",stop);
+  })();
+  $("kiosk").addEventListener("click",e=>{
+    const n=e.target.closest("[data-ks]"); if(n){ kSamples=+n.dataset.ks; kSize=kSamples<=2?1:2; kGo("tickets"); return; }
+    const g=e.target.closest("[data-kgo]"); if(g){ if(g.dataset.kgo==="submit") kSubmit(); else { if(g.dataset.kgo==="start") kInput=""; kGo(g.dataset.kgo); } return; }
+    const k=e.target.closest("[data-kk]"); if(k){ const v=k.dataset.kk;
+      if(v==="del") kInput=kInput.slice(0,-1); else if(v==="clr") kInput=""; else if(kInput.length<digits()) kInput+=v;
+      kMsg=""; renderKiosk(); kArm(); }
+  });
+
+
+  /* ---------- Shift summary ---------- */
+  function renderSummary(){
+    const now=Date.now(), all=live(), M=model(now);
+    const avg=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):null;
+    const pct=(a,b)=>b?Math.round(a/b*100)+'%':'–';
+    const seen=all.filter(t=>t.started&&!t.noShow);
+    const noShow=all.filter(t=>t.noShow);
+    const by=r=>all.filter(t=>t.route===r).length;
+    const away=all.filter(t=>t.route==="away");
+    const back=away.filter(t=>t.checkedIn||t.started).length, awayNo=away.filter(t=>t.noShow&&!t.checkedIn).length;
+    const waits=seen.filter(t=>t.route!=="direct").map(t=>(t.started-(t.checkedIn||t.issued))/MIN);
+    const sess=all.filter(t=>t.started&&t.finished&&!t.noShow).map(t=>(t.finished-t.started)/MIN);
+    const q=seen.filter(t=>t.quoteStart).map(t=>(t.started-t.quoteStart)/MIN);
+    const qAvg=avg(q), within=q.filter(d=>Math.abs(d)<=10).length;
+    const hours={}; all.forEach(t=>{ const d=new Date(t.issued); d.setMinutes(0,0,0); hours[d.getTime()]=(hours[d.getTime()]||0)+1; });
+    const busy=Object.entries(hours).sort((a,b)=>b[1]-a[1])[0];
+    const first=all.slice().sort(byIssued)[0];
+    const row=(k,v,sub)=>'<div class="li"><span>'+k+'</span><span class="v">'+v+(sub?'<span class="sub">'+sub+'</span>':'')+'</span></div>';
+    const g=(title,rows)=>'<div class="gh">'+title+'</div><div class="group">'+rows.join("")+'</div>';
+    const stats=sessionStats().filter(r=>r.n);
+    $("ysBody").innerHTML=!all.length?'<p class="foot" style="margin-top:.5rem">No tickets this shift yet.</p>':
+      g('People',[
+        row('Tickets issued',all.length,first?'Since '+tFmt(first.issued):''),
+        row('Seen',seen.length),
+        row('Straight in / waited here / sent away',by("direct")+' / '+by("onsite")+' / '+by("away")),
+        row('No-shows',noShow.length),
+        row('Still waiting or coming back',M.here.length+M.away.length),
+        row('Busiest hour',busy?tFmt(+busy[0]).replace(':00','')+' – '+tFmt(+busy[0]+3600000).replace(':00',''):'–',busy?busy[1]+' tickets':'')
+      ])+
+      g('Coming back',[
+        row('Came back',back+' of '+(back+awayNo),pct(back,back+awayNo)),
+      ])+
+      g('Times',[
+        row('Average wait on site',durFmt(avg(waits)),waits.length?'Longest '+durFmt(Math.round(Math.max(...waits))):''),
+        row('Average session',durFmt(avg(sess)),sess.length?'Longest '+durFmt(Math.round(Math.max(...sess))):''),
+        row('Seen vs what they were told',qAvg==null?'–':qAvg===0?'On time':durFmt(Math.abs(qAvg))+(qAvg>0?' later':' earlier'),q.length?pct(within,q.length)+' within 10 min':'')
+      ])+
+      (stats.length?'<div class="gh">Sessions by peer</div><div class="group">'+stats.map(r=>row(esc(r.ini),r.n+' session'+(r.n>1?'s':''),'Average '+r.avg+' min')).join("")+'</div>':'')+
+      '<p class="foot">Finished and current tickets this shift. Export tickets for the full detail.</p>';
+  }
+  $("openSummary").addEventListener("click",()=>{ showSheet("ySheet"); renderSummary(); });
+
   /* ---------- Next up screen ---------- */
   let boardOpen=false, boardNo=null;
   function renderBoard(now,here,away,free,all){
@@ -922,16 +1210,16 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     const changed=boardNo!==(nx?nx.id:null); boardNo=nx?nx.id:null;
     if(nx){
       const more=here.length-1;
-      el.innerHTML='<div class="nb-led'+(changed?' swap':'')+'"><span class="nb-ghost">'+ghost+'</span><span class="nb-num">'+N(nx.no)+'</span></div>'+
+      el.innerHTML='<div class="nb-led'+(changed?' swap':'')+'"><span class="nb-ghost">'+ghost+'</span><span class="nb-num">'+N(nx.no)+'</span></div>'+(nx.lap?'<div class="nb-star">'+STARS(nx.lap)+'</div>':'')+
         '<div class="nb-sub">Waiting '+durFmt(mins(now-(nx.checkedIn||nx.issued)))+(more>0?'. '+more+' more after this.':'.')+'</div>'+
         '<div class="nb-acts"><button class="nb-skip" data-id="'+nx.id+'" data-act="noshow">Not here</button>'+
-        '<button class="nb-go" data-id="'+nx.id+'" data-act="start">Start '+N(nx.no)+'</button></div>'+
+        '<button class="nb-go" data-id="'+nx.id+'" data-act="start">Start '+L(nx)+'</button></div>'+
         '<div class="nb-foot">Team free '+free+' of '+onShift().length+'</div>';
     } else {
       const due=away[0];
       el.innerHTML='<div class="nb-led nb-dim"><span class="nb-ghost">'+ghost+'</span><span class="nb-num"></span></div>'+
         '<div class="nb-sub">No one waiting here.</div>'+
-        '<div class="nb-foot">'+(due?'Next due back: '+N(due.no)+' at '+tFmt(due.winStart)+'. ':'')+'Team free '+free+' of '+onShift().length+'</div>';
+        '<div class="nb-foot">'+(due?'Next due back: '+L(due)+' at '+tFmt(due.winStart)+'. ':'')+'Team free '+free+' of '+onShift().length+'</div>';
     }
     if(changed) requestAnimationFrame(()=>requestAnimationFrame(()=>{ const l=el.querySelector(".nb-led"); l&&l.classList.remove("swap"); }));
   }
@@ -953,13 +1241,38 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     openSheet=null; sheetTicket=null; sheetPeer=null;
     if(!silent){ pending=null; if(lastFocus&&lastFocus.focus) lastFocus.focus({preventScroll:true}); }
   }
-  function openTicket(id){ showSheet("tSheet"); sheetTicket=id; renderTicketSheet(); }
+  function openTicket(id){ editNo=null; showSheet("tSheet"); sheetTicket=id; renderTicketSheet(); }
+  let editNo=null, editVal="", editMsg="";
+  function saveRenum(){
+    const t=S.tickets.find(x=>x.id===editNo); if(!t) return;
+    const no=parseInt(editVal,10);
+    if(isNaN(no)||no>S.settings.rollMax){ editMsg="Enter a number from 0 to "+S.settings.rollMax+"."; renderTicketSheet(); return; }
+    // Work out the round (★) from the ticket issued just before this one.
+    const before=S.tickets.filter(x=>!x.deleted&&x.id!==t.id&&x.issued<=t.issued).sort(byIssued).pop()||null;
+    const lap=lapAfter(before,no), no2=t.no2!=null?wrap(no+1):null;
+    const clash=live().some(x=>x.id!==t.id&&["here","away"].includes(state(x))&&((x.no===no&&(x.lap||0)===lap)||(no2!=null&&x.no===no2)||(x.no2!=null&&x.no2===no)));
+    if(clash){ editMsg=N(no)+STARS(lap)+" is already in the queue."; renderTicketSheet(); return; }
+    const old=L(t); snap(t);
+    t.no=no; t.lap=lap; if(no2!=null){ t.no2=no2; t.lap2=no2<no?lap+1:lap; }
+    if(lastLive()&&lastLive().id===t.id) S.nextNo=wrap((no2!=null?no2:no)+1);
+    save(); lastUndo={ids:[t.id]}; editNo=null; editMsg="";
+    toast("Ticket "+old+" changed to "+L(t)); render(); renderTicketSheet();
+  }
+  document.addEventListener("click",e=>{
+    const f=e.target.closest("[data-renum]"); if(f){ const t=S.tickets.find(x=>x.id===+f.dataset.renum); editNo=t.id; editVal=N(t.no); editMsg=""; renderTicketSheet(); setTimeout(()=>{ const i=$("renumIn"); if(i){ i.focus(); i.select(); } },30); return; }
+    if(e.target.id==="renumSave"){ saveRenum(); return; }
+    if(e.target.id==="renumCancel"){ editNo=null; editMsg=""; renderTicketSheet(); }
+  });
+  document.addEventListener("input",e=>{ if(e.target.id==="renumIn"){ e.target.value=e.target.value.replace(/\D/g,""); editVal=e.target.value; } });
+  document.addEventListener("keydown",e=>{ if(e.target.id==="renumIn"&&e.key==="Enter") saveRenum(); });
   function openPeer(id){ showSheet("mSheet"); sheetPeer=id; renderPeerSheet(); }
 
   function renderSettings(){
     document.querySelectorAll(".mini").forEach(el=>{ const k=el.dataset.key, u=el.dataset.unit; el.querySelector("output").textContent=S.settings[k]+(u?" "+u:""); });
     document.querySelectorAll("#themeSeg button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.theme===S.settings.theme)));
     $("wakeSwitch").setAttribute("aria-checked",String(!!S.settings.wake));
+    if(document.activeElement!==$("closeAt")) $("closeAt").value=S.settings.closeAt||"";
+    $("closeClear").hidden=!S.settings.closeAt;
   }
   function applyTheme(){ const r=document.documentElement; if(S.settings.theme==="auto") r.removeAttribute("data-theme"); else r.setAttribute("data-theme",S.settings.theme);
     r.setAttribute("data-view",S.settings.view||"list");
@@ -974,10 +1287,10 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
 
   /* ---------- Export ---------- */
   function csvTickets(){
-    const head=["ticket","route","issued","window_start","window_end","checked_in","session_start","session_end","peer","no_show","wait_from_issue_min","wait_on_site_min","session_min","total_on_site_min","peers_on_shift_at_issue","team_capacity_at_issue","removed"];
+    const head=["ticket","lap","ticket_label","tickets","samples","source","route","issued","window_start","window_end","checked_in","session_start","session_end","peer","no_show","quoted_seen_at","wait_from_issue_min","wait_on_site_min","session_min","total_on_site_min","peers_on_shift_at_issue","team_capacity_at_issue","removed"];
     const rows=S.tickets.map(t=>{
       const arrive=t.checkedIn||t.issued;
-      return [N(t.no),t.route||"",iso(t.issued),iso(t.winStart),iso(t.winEnd),iso(t.checkedIn),iso(t.started),iso(t.finished),t.peer||"",iso(t.noShow),
+      return [N(t.no),t.lap||0,L(t),t.size||1,t.samples||"",t.source||"desk",t.route||"",iso(t.issued),iso(t.winStart),iso(t.winEnd),iso(t.checkedIn),iso(t.started),iso(t.finished),t.peer||"",iso(t.noShow),iso(t.quoteStart),
         t.started?((t.started-t.issued)/MIN).toFixed(1):"", t.started?((t.started-arrive)/MIN).toFixed(1):"",
         t.started&&t.finished?((t.finished-t.started)/MIN).toFixed(1):"", t.finished?((t.finished-arrive)/MIN).toFixed(1):"",
         t.staffOnShift??t.staffAtIssue??"", t.capAtIssue??"", t.deleted?"yes":""];
@@ -1023,6 +1336,16 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
   $("addPeerBtn").addEventListener("click",()=>{ $("iniNote").textContent="Use the same initials as the survey."; showSheet("aSheet"); });
   $("iniAdd").addEventListener("click",addPeer);
   $("iniIn").addEventListener("keydown",e=>{ if(e.key==="Enter") addPeer(); });
+  // Look up a ticket someone is asking about: opens the oldest live ticket with that number.
+  $("findNo").addEventListener("input",()=>{
+    const el=$("findNo"), v=el.value.replace(/\D/g,""); el.value=v;
+    if(v.length<digits()) return;
+    const no=parseInt(v,10), m=model(Date.now());
+    const hit=m.here.concat(m.away).filter(t=>t.no===no||t.no2===no).sort((a,b)=>qkey(a)-qkey(b))[0];
+    el.value=""; el.blur();
+    if(hit) openTicket(hit.id); else toast("Ticket "+N(no)+" isn't waiting or coming back");
+  });
+  $("editTeam").addEventListener("click",()=>{ editTeam=!editTeam; render(); });
   $("openStats").addEventListener("click",()=>{ showSheet("xSheet"); renderStats(); });
 
   document.addEventListener("click",e=>{
@@ -1054,6 +1377,7 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
   });
 
   $("openBoard").addEventListener("click",openBoard);
+  $("openKiosk").addEventListener("click",openKiosk);
   $("closeBoard").addEventListener("click",closeBoard);
   $("openHelp").addEventListener("click",()=>showSheet("hSheet"));
   $("openSettings").addEventListener("click",()=>{ renderSettings(); showSheet("sSheet"); });
@@ -1063,6 +1387,8 @@ html[data-view="peers"] #mainCol .q-t{font-size:.9375rem}
     down.addEventListener("click",()=>bump(-1)); up.addEventListener("click",()=>bump(1));
   });
   document.querySelectorAll("#themeSeg button").forEach(b=>b.addEventListener("click",()=>{ S.settings.theme=b.dataset.theme; save(); applyTheme(); renderSettings(); }));
+  $("closeAt").addEventListener("change",()=>{ S.settings.closeAt=$("closeAt").value||""; save(); renderSettings(); render(); });
+  $("closeClear").addEventListener("click",()=>{ S.settings.closeAt=""; save(); renderSettings(); render(); });
   $("wakeSwitch").addEventListener("click",()=>{ S.settings.wake=!S.settings.wake; save(); renderSettings(); applyWake(); });
   document.addEventListener("visibilitychange",()=>{ applyWake(); if(document.visibilityState==="visible") render(); });
   $("exportTickets").addEventListener("click",()=>exportCSV("queue-tickets_"+dateTag()+".csv",csvTickets()));
